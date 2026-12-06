@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Give Item"
+  },
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "namespace",
+      "label": {
+        "text": "Namespace"
+      },
+      "initial": "reglib"
+    },
+    {
+      "type": "minecraft:text",
+      "key": "item_id",
+      "label": {
+        "text": "Item ID"
+      },
+      "initial": "example_item"
+    },
+    {
+      "type": "minecraft:text",
+      "key": "player",
+      "label": {
+        "text": "Player(s)"
+      },
+      "initial": "@s"
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "count",
+      "width": 100,
+      "label": {
+        "text": "Amount"
+      },
+      "start": 1,
+      "end": 99,
+      "step": 1,
+      "initial": 1
+    }
+  ],
+  "pause": false,
+  "actions": [
+    {
+      "label": {
+        "text": "Give Item!"
+      },
+      "width": 100,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function $(namespace):give_item/$(item_id) {player:'$(player)',count:$(count)}"
+      }
+    }
+  ]
+}

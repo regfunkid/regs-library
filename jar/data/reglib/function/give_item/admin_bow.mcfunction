@@ -1,0 +1,2 @@
+$give $(player) minecraft:crossbow[minecraft:enchantments={power:255,quick_charge:15,infinity:1,punch:255,piercing:5},minecraft:enchantment_glint_override=false,item_name="Dimensional Eraser",minecraft:tooltip_display={hidden_components:[enchantments,unbreakable]},unbreakable={},lore=[{text:"(Admin Item)",color:"gray",italic:false},{"text":"Reg's Library",color:blue}]] $(count)
+$give $(player) arrow[intangible_projectile={},item_name="Bullet",item_model="iron_nugget"] 1
