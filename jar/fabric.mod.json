@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "Licence": "MTT",
+  "id": "reglib",
+  "version": "1.0+26.3+mod",
+  "name": "Reg's Library",
+  "icon": "icon.png",
+  "description": "A Simple Datapack library mimicing Forge's tag systems, with some useful features.",
+	"authors": [
+		"regfunkid"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/datapack/regs-library"
+	}
+}
