@@ -1,0 +1,16 @@
+modLoader = 'lowcodefml'
+loaderVersion = '[1,)'
+license = 'MTT'
+
+[[mods]]
+  modId="reglib"
+  version="1.0+26.3+mod"
+  displayName="Reg's Library"
+  updateJSONURL="https://api.modrinth.com/updates/VnPSSlPA/forge_updates.json?neoforge=only"
+  displayURL="https://modrinth.com/datapack/regs-library"
+  logoFile="logo.png"
+  credits="reginald, alphonzo"
+  authors="regfunkid"
+  description='''
+  A Simple Datapack library mimicing Forge's tag systems, with some useful features.
+  '''

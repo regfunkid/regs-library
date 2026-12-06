@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "min_format": 121,
+    "max_format": 121,
+    "description": {
+      "player": "regfunkid",
+      "extra": [
+        " <--- A Simple Datapack library mimicing Forge's tag systems, with some useful features. Created by this guy"
+      ]
+    }
+  }
+}
